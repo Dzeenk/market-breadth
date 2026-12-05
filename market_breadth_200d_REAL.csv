@@ -1,9 +1,8 @@
 Date,Up_4pct_Daily,Down_4pct_Daily,Up_2pct_Daily,Down_2pct_Daily,Up_25pct_Quarter,Down_25pct_Quarter,Up_50pct_Quarter,Up_25pct_Month,Total_Stocks,10Day_Bulls,10Day_Bears,10Day_Ratio,DCR,Market_Regime,Swing_Signal
-2026-02-18,0,0,7,1,4,2,0,0,64,,,,0,BEAR,CASH
 2026-02-19,0,0,0,3,4,2,0,0,64,,,,0,BEAR,CASH
 2026-02-20,1,0,5,1,4,2,0,0,64,,,,1,BEAR,CASH
 2026-02-23,1,9,8,23,5,2,0,0,64,,,,-7,BEAR,CASH
-2026-02-24,2,0,10,3,8,2,0,0,64,4,9,0.44,-5,BEAR,CASH
+2026-02-24,2,0,10,3,8,2,0,0,64,,,,-5,BEAR,CASH
 2026-02-25,2,2,15,5,6,1,0,0,64,6,11,0.55,-5,BEAR,CASH
 2026-02-26,2,1,8,6,7,1,0,0,64,8,12,0.67,-4,BEAR,CASH
 2026-02-27,1,5,16,10,6,1,0,0,64,9,17,0.53,-8,BEAR,CASH
@@ -199,3 +198,4 @@ Date,Up_4pct_Daily,Down_4pct_Daily,Up_2pct_Daily,Down_2pct_Daily,Up_25pct_Quarte
 2026-11-30,1,1,5,7,1,3,0,0,63,28,33,0.85,97,BEAR,CASH
 2026-12-02,0,0,10,3,0,4,0,0,63,28,29,0.97,97,BEAR,CASH
 2026-12-03,4,1,5,6,1,3,0,0,63,32,24,1.33,100,BEAR,CASH
+2026-12-04,0,5,5,10,4,3,0,0,63,31,26,1.19,95,BEAR,CASH
