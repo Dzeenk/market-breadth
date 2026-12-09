@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-08T07:50:06.505733Z",
-  "latest_date": "2026-12-07",
-  "ratio": 1.19,
+  "last_updated": "2026-12-09T07:00:28.568973Z",
+  "latest_date": "2026-12-08",
+  "ratio": 2.27,
   "up25q": 4,
-  "dn25q": 4,
-  "up4": 0,
-  "dn4": 3,
+  "dn25q": 3,
+  "up4": 3,
+  "dn4": 0,
   "regime": "BEAR",
   "signal": "CASH",
   "total_rows": 200
